@@ -1,0 +1,23 @@
+# Local secrets
+.env
+!.env.example
+
+# Local Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated Chainlit translations
+.chainlit/translations/
+
+# Local model index and user/generated workspace data
+memory/chroma_db/
+workspace/data/
+workspace/docs/
+workspace/projects/
+
+# Local n8n exports may contain private credential identifiers or workflow data
+/My workflow.json
+/luxion-n8n-canvas-backup.json
